@@ -32,7 +32,7 @@ The App is available on Android (Google Play) and iOS (App Store).
 To use Lion's Notes, you must create an account using a valid email address or supported social sign-in provider. You are responsible for providing accurate information and keeping your login credentials secure.
 
 ### 3.2 Account Responsibility
-You are solely responsible for all activity that occurs under your account. Notify us immediately at **lionnotes.app@gmail.com** if you suspect unauthorized access.
+You are solely responsible for all activity that occurs under your account. Notify us immediately at **chaosdady84@gmail.com* if you suspect unauthorized access.
 
 ### 3.3 Account Termination
 You may delete your account at any time from within the App (Settings → Delete Account). Upon deletion, all your data stored on our servers will be permanently removed.
